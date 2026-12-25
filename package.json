@@ -11,9 +11,12 @@
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "example": "tsx src/examples/run-triage.ts"
+    "example": "tsx src/examples/run-triage.ts",
+    "example:safe-to-spend": "tsx src/examples/run-safe-to-spend.ts",
+    "planner": "tsx src/examples/run-budget-planner.ts"
   },
   "dependencies": {
+    "dotenv": "^18.0.10",
     "sarvamai": "^1.1.25"
   },
   "devDependencies": {

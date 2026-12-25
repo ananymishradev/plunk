@@ -35,3 +35,22 @@ export type { DecisionClient } from "./prism/client.js";
 
 export { triageTicket } from "./examples/triage.js";
 export type { TriageResult } from "./examples/triage.js";
+
+// --- Personal finance calculations ----------------------------------------
+
+export { calculateSafeToSpend } from "./finance/safe-to-spend.js";
+export type {
+  SafeToSpendInput,
+  SafeToSpendResult,
+} from "./finance/safe-to-spend.js";
+export { allocateByPercentages } from "./finance/allocation.js";
+export type {
+  AllocationBucket,
+  BucketAllocation,
+} from "./finance/allocation.js";
+export { reviewInvestmentPlan } from "./finance/investment-review.js";
+export type {
+  AdviserReviewAction,
+  InvestmentReviewInput,
+  InvestmentReviewResult,
+} from "./finance/investment-review.js";
