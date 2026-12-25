@@ -1,0 +1,25 @@
+{
+  "name": "sarvam-prism-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript template for AI products built on Sarvam Prism (System-1 decision model). Next.js UI to be added later.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "example": "tsx src/examples/run-triage.ts"
+  },
+  "dependencies": {
+    "sarvamai": "^1.1.25"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
